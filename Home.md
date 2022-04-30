@@ -1,6 +1,6 @@
 Welcome to the world-clock wiki!
 
-* Introduction 
+* [[Introduction]] 
   * Why HTML5 Canvas?
   * Why a clock?
   * What can I learn from all this?
