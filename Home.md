@@ -5,6 +5,11 @@ Welcome to the world-clock wiki!
   * Why a clock?
   * What can I learn from all this?
   * Who is the author?
+* A Quick Tour of the Repo
+  * Where to look for the Code
+  * Core files: script.js, index.html, style.css
+  * Support files: readme.md, LICENSE, .gitignore
+  * Resource files: images/World-Clock-XL.png
 * A Short and Sweet intro to HTML5 Canvas
 * Javascript on a Need to Know Basis
 * How Computers Think About Time and Dates
