@@ -10,6 +10,12 @@ Welcome to the world-clock wiki!
   * Core files: script.js, index.html, style.css
   * Support files: readme.md, LICENSE, .gitignore
   * Resource files: images/World-Clock-XL.png
+* Architecture and Infrastructure
+  * No setup, no sweat
+  * Single .js file
+  * No web server
+  * No resources (fonts, images, sounds)
+  * No build no deploy
 * A Short and Sweet intro to HTML5 Canvas
 * Javascript on a Need to Know Basis
 * How Computers Think About Time and Dates
