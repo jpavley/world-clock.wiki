@@ -1,1 +1,0 @@
-This wiki is really a short book for a beginner on the topic learning to code. It's not really about web coding or even HTML5 Canvas or Javascript. Those subjects are covered only in as much detail as to use them as a path towards our main goal of learning how to learn to code.
