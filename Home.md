@@ -1,6 +1,7 @@
 Welcome to the world-clock wiki!
 
-* [[Introduction]] 
+* [[Introduction]]
+  * The project of learning to code
   * Why HTML5 Canvas?
   * Why a clock?
   * What can I learn from all this?
